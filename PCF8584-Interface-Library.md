@@ -2,7 +2,7 @@ The following code is a small "library" implementing functions to initialize the
 
 Ideally the code should be put in a file named `pcf8584.asm` which can then be `!source`'d from the main assembly file.
 
-```nesasm
+```asm
 !addr {
 	PCF_BASE = $fe04
 	
